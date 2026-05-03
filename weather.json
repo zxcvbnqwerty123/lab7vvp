@@ -5,7 +5,7 @@
   },
   "weather": [
     {
-      "description": "пасмурно"
+      "description": "rain"
     }
   ],
   "main": {
@@ -17,5 +17,5 @@
   "clouds": {
     "all": 100
   },
-  "name": "Киров"
+  "name": "Kirov"
 }
