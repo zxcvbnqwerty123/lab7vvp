@@ -1,0 +1,21 @@
+{
+  "coord": {
+    "lon": 49.6601,
+    "lat": 58.5966
+  },
+  "weather": [
+    {
+      "description": "пасмурно"
+    }
+  ],
+  "main": {
+    "temp": 5.69
+  },
+  "wind": {
+    "speed": 4.27
+  },
+  "clouds": {
+    "all": 100
+  },
+  "name": "Киров"
+}
